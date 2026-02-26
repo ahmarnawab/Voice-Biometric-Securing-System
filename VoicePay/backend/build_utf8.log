@@ -1,0 +1,700 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.voicepay:backend >------------------------
+[INFO] Building backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-mongodb/4.0.3/spring-boot-starter-data-mongodb-4.0.3.pom
+Progress (1): 981 B
+Progress (1): 2.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-mongodb/4.0.3/spring-boot-starter-data-mongodb-4.0.3.pom (2.3 kB at 3.8 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-mongodb/4.0.3/spring-boot-starter-mongodb-4.0.3.pom
+Progress (1): 977 B
+Progress (1): 2.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-mongodb/4.0.3/spring-boot-starter-mongodb-4.0.3.pom (2.5 kB at 14 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-mongodb/4.0.3/spring-boot-mongodb-4.0.3.pom
+Progress (1): 1.0 kB
+Progress (1): 2.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-mongodb/4.0.3/spring-boot-mongodb-4.0.3.pom (2.0 kB at 16 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/5.6.3/mongodb-driver-sync-5.6.3.pom
+Progress (1): 1.4 kB
+Progress (1): 1.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/5.6.3/mongodb-driver-sync-5.6.3.pom (1.7 kB at 17 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/mongodb/bson/5.6.3/bson-5.6.3.pom
+Progress (1): 1.2 kB
+Progress (1): 1.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/mongodb/bson/5.6.3/bson-5.6.3.pom (1.3 kB at 6.3 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/5.6.3/mongodb-driver-core-5.6.3.pom
+Progress (1): 1.2 kB
+Progress (1): 4.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/5.6.3/mongodb-driver-core-5.6.3.pom (4.7 kB at 50 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-bom/4.1.87.Final/netty-bom-4.1.87.Final.pom
+Progress (1): 787 B
+Progress (1): 2.0 kB
+Progress (1): 10.0 kB
+Progress (1): 13 kB  
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-bom/4.1.87.Final/netty-bom-4.1.87.Final.pom (13 kB at 138 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/mongodb/bson-record-codec/5.6.3/bson-record-codec-5.6.3.pom
+Progress (1): 1.2 kB
+Progress (1): 1.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/mongodb/bson-record-codec/5.6.3/bson-record-codec-5.6.3.pom (1.5 kB at 15 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-data-mongodb/4.0.3/spring-boot-data-mongodb-4.0.3.pom
+Progress (1): 1.0 kB
+Progress (1): 2.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-data-mongodb/4.0.3/spring-boot-data-mongodb-4.0.3.pom (2.7 kB at 27 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-mongodb/5.0.3/spring-data-mongodb-5.0.3.pom
+Progress (1): 1.0 kB
+Progress (1): 3.9 kB
+Progress (1): 7.9 kB
+Progress (1): 11 kB 
+Progress (1): 13 kB
+Progress (1): 14 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-mongodb/5.0.3/spring-data-mongodb-5.0.3.pom (14 kB at 75 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-mongodb-parent/5.0.3/spring-data-mongodb-parent-5.0.3.pom
+Progress (1): 1.1 kB
+Progress (1): 3.8 kB
+Progress (1): 4.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-mongodb-parent/5.0.3/spring-data-mongodb-parent-5.0.3.pom (4.3 kB at 43 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-mongodb/4.0.3/spring-boot-starter-data-mongodb-4.0.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-mongodb/4.0.3/spring-boot-starter-mongodb-4.0.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-mongodb/4.0.3/spring-boot-mongodb-4.0.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/5.6.3/mongodb-driver-sync-5.6.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/mongodb/bson/5.6.3/bson-5.6.3.jar
+Progress (1): 0.9/52 kB
+Progress (1): 2.3/52 kB
+Progress (1): 3.7/52 kB
+Progress (1): 5.0/52 kB
+Progress (1): 6.4/52 kB
+Progress (1): 7.8/52 kB
+Progress (1): 9.1/52 kB
+Progress (1): 11/52 kB 
+Progress (1): 12/52 kB
+Progress (1): 12/52 kB
+Progress (1): 14/52 kB
+Progress (1): 15/52 kB
+Progress (1): 16/52 kB
+Progress (1): 18/52 kB
+Progress (1): 19/52 kB
+Progress (1): 21/52 kB
+Progress (1): 22/52 kB
+Progress (1): 26/52 kB
+Progress (1): 30/52 kB
+Progress (1): 35/52 kB
+Progress (1): 39/52 kB
+Progress (1): 43/52 kB
+Progress (1): 47/52 kB
+Progress (1): 51/52 kB
+Progress (1): 52 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-mongodb/4.0.3/spring-boot-mongodb-4.0.3.jar (52 kB at 408 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/5.6.3/mongodb-driver-core-5.6.3.jar
+Progress (1): 0/1.9 MB
+Progress (2): 0/1.9 MB | 0.9/173 kB
+Progress (2): 0/1.9 MB | 0.9/173 kB
+Progress (2): 0/1.9 MB | 2.3/173 kB
+Progress (3): 0/1.9 MB | 2.3/173 kB | 0.9/529 kB
+Progress (3): 0/1.9 MB | 3.7/173 kB | 0.9/529 kB
+Progress (3): 0/1.9 MB | 3.7/173 kB | 0.9/529 kB
+Progress (3): 0/1.9 MB | 3.7/173 kB | 2.3/529 kB
+Progress (3): 0/1.9 MB | 5.0/173 kB | 2.3/529 kB
+Progress (3): 0/1.9 MB | 5.0/173 kB | 3.7/529 kB
+Progress (3): 0/1.9 MB | 6.4/173 kB | 3.7/529 kB
+Progress (3): 0/1.9 MB | 6.4/173 kB | 3.7/529 kB
+Progress (3): 0/1.9 MB | 6.4/173 kB | 5.0/529 kB
+Progress (3): 0/1.9 MB | 7.8/173 kB | 5.0/529 kB
+Progress (3): 0/1.9 MB | 7.8/173 kB | 6.4/529 kB
+Progress (3): 0/1.9 MB | 8.2/173 kB | 6.4/529 kB
+Progress (3): 0/1.9 MB | 8.2/173 kB | 7.8/529 kB
+Progress (3): 0/1.9 MB | 9.6/173 kB | 7.8/529 kB
+Progress (3): 0/1.9 MB | 9.6/173 kB | 7.8/529 kB
+Progress (3): 0/1.9 MB | 11/173 kB | 7.8/529 kB 
+Progress (3): 0/1.9 MB | 12/173 kB | 7.8/529 kB
+Progress (3): 0/1.9 MB | 12/173 kB | 7.8/529 kB
+Progress (3): 0/1.9 MB | 12/173 kB | 9.1/529 kB
+Progress (3): 0/1.9 MB | 14/173 kB | 9.1/529 kB
+Progress (3): 0/1.9 MB | 14/173 kB | 9.1/529 kB
+Progress (3): 0/1.9 MB | 14/173 kB | 11/529 kB 
+Progress (3): 0/1.9 MB | 15/173 kB | 11/529 kB
+Progress (3): 0/1.9 MB | 15/173 kB | 12/529 kB
+Progress (3): 0/1.9 MB | 16/173 kB | 12/529 kB
+Progress (3): 0/1.9 MB | 16/173 kB | 12/529 kB
+Progress (3): 0/1.9 MB | 16/173 kB | 14/529 kB
+Progress (3): 0/1.9 MB | 16/173 kB | 15/529 kB
+Progress (3): 0/1.9 MB | 18/173 kB | 15/529 kB
+Progress (3): 0/1.9 MB | 18/173 kB | 15/529 kB
+Progress (4): 0/1.9 MB | 18/173 kB | 15/529 kB | 0.9/4.8 kB
+Progress (4): 0/1.9 MB | 19/173 kB | 15/529 kB | 0.9/4.8 kB
+Progress (4): 0/1.9 MB | 19/173 kB | 15/529 kB | 2.3/4.8 kB
+Progress (4): 0/1.9 MB | 21/173 kB | 15/529 kB | 2.3/4.8 kB
+Progress (4): 0/1.9 MB | 21/173 kB | 15/529 kB | 3.7/4.8 kB
+Progress (4): 0/1.9 MB | 21/173 kB | 16/529 kB | 3.7/4.8 kB
+Progress (4): 0/1.9 MB | 21/173 kB | 16/529 kB | 4.8 kB    
+Progress (4): 0/1.9 MB | 21/173 kB | 18/529 kB | 4.8 kB
+Progress (4): 0/1.9 MB | 22/173 kB | 18/529 kB | 4.8 kB
+Progress (4): 0/1.9 MB | 22/173 kB | 19/529 kB | 4.8 kB
+Progress (4): 0/1.9 MB | 23/173 kB | 19/529 kB | 4.8 kB
+Progress (4): 0/1.9 MB | 23/173 kB | 21/529 kB | 4.8 kB
+Progress (4): 0/1.9 MB | 25/173 kB | 21/529 kB | 4.8 kB
+Progress (4): 0/1.9 MB | 25/173 kB | 22/529 kB | 4.8 kB
+Progress (5): 0/1.9 MB | 25/173 kB | 22/529 kB | 4.8 kB | 0.9/4.8 kB
+Progress (5): 0/1.9 MB | 25/173 kB | 22/529 kB | 4.8 kB | 2.3/4.8 kB
+Progress (5): 0/1.9 MB | 25/173 kB | 23/529 kB | 4.8 kB | 2.3/4.8 kB
+Progress (5): 0/1.9 MB | 25/173 kB | 23/529 kB | 4.8 kB | 3.4/4.8 kB
+                                                                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-mongodb/4.0.3/spring-boot-starter-data-mongodb-4.0.3.jar (4.8 kB at 22 kB/s)
+Progress (4): 0/1.9 MB | 25/173 kB | 23/529 kB | 4.8 kB
+                                                       
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-data-mongodb/4.0.3/spring-boot-data-mongodb-4.0.3.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-mongodb/4.0.3/spring-boot-starter-mongodb-4.0.3.jar (4.8 kB at 22 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-mongodb/5.0.3/spring-data-mongodb-5.0.3.jar
+Progress (3): 0/1.9 MB | 25/173 kB | 25/529 kB
+Progress (3): 0/1.9 MB | 26/173 kB | 25/529 kB
+Progress (3): 0/1.9 MB | 26/173 kB | 25/529 kB
+Progress (3): 0/1.9 MB | 26/173 kB | 26/529 kB
+Progress (3): 0/1.9 MB | 27/173 kB | 26/529 kB
+Progress (3): 0/1.9 MB | 27/173 kB | 27/529 kB
+Progress (3): 0/1.9 MB | 29/173 kB | 27/529 kB
+Progress (3): 0/1.9 MB | 29/173 kB | 29/529 kB
+Progress (3): 0/1.9 MB | 29/173 kB | 29/529 kB
+Progress (3): 0/1.9 MB | 30/173 kB | 29/529 kB
+Progress (3): 0/1.9 MB | 30/173 kB | 30/529 kB
+Progress (3): 0/1.9 MB | 31/173 kB | 30/529 kB
+Progress (3): 0/1.9 MB | 31/173 kB | 31/529 kB
+Progress (3): 0/1.9 MB | 33/173 kB | 31/529 kB
+Progress (3): 0/1.9 MB | 33/173 kB | 33/529 kB
+Progress (3): 0/1.9 MB | 33/173 kB | 33/529 kB
+Progress (3): 0/1.9 MB | 34/173 kB | 33/529 kB
+Progress (3): 0/1.9 MB | 34/173 kB | 34/529 kB
+Progress (3): 0/1.9 MB | 36/173 kB | 34/529 kB
+Progress (3): 0/1.9 MB | 36/173 kB | 36/529 kB
+Progress (3): 0/1.9 MB | 37/173 kB | 36/529 kB
+Progress (3): 0/1.9 MB | 37/173 kB | 37/529 kB
+Progress (3): 0/1.9 MB | 38/173 kB | 37/529 kB
+Progress (3): 0/1.9 MB | 40/173 kB | 37/529 kB
+Progress (3): 0/1.9 MB | 40/173 kB | 38/529 kB
+Progress (3): 0/1.9 MB | 41/173 kB | 38/529 kB
+Progress (3): 0/1.9 MB | 41/173 kB | 40/529 kB
+Progress (3): 0/1.9 MB | 42/173 kB | 40/529 kB
+Progress (3): 0.1/1.9 MB | 42/173 kB | 40/529 kB
+Progress (3): 0.1/1.9 MB | 42/173 kB | 41/529 kB
+Progress (3): 0.1/1.9 MB | 44/173 kB | 41/529 kB
+Progress (3): 0.1/1.9 MB | 44/173 kB | 42/529 kB
+Progress (3): 0.1/1.9 MB | 44/173 kB | 42/529 kB
+Progress (3): 0.1/1.9 MB | 44/173 kB | 44/529 kB
+Progress (3): 0.1/1.9 MB | 45/173 kB | 44/529 kB
+Progress (3): 0.1/1.9 MB | 47/173 kB | 44/529 kB
+Progress (3): 0.1/1.9 MB | 47/173 kB | 45/529 kB
+Progress (3): 0.1/1.9 MB | 48/173 kB | 45/529 kB
+Progress (3): 0.1/1.9 MB | 48/173 kB | 47/529 kB
+Progress (3): 0.1/1.9 MB | 49/173 kB | 47/529 kB
+Progress (3): 0.1/1.9 MB | 51/173 kB | 47/529 kB
+Progress (3): 0.1/1.9 MB | 51/173 kB | 48/529 kB
+Progress (3): 0.1/1.9 MB | 51/173 kB | 48/529 kB
+Progress (3): 0.1/1.9 MB | 51/173 kB | 49/529 kB
+Progress (3): 0.1/1.9 MB | 52/173 kB | 49/529 kB
+Progress (3): 0.1/1.9 MB | 53/173 kB | 49/529 kB
+Progress (3): 0.1/1.9 MB | 53/173 kB | 51/529 kB
+Progress (3): 0.1/1.9 MB | 55/173 kB | 51/529 kB
+Progress (3): 0.1/1.9 MB | 55/173 kB | 52/529 kB
+Progress (3): 0.1/1.9 MB | 55/173 kB | 53/529 kB
+Progress (3): 0.1/1.9 MB | 55/173 kB | 55/529 kB
+Progress (3): 0.1/1.9 MB | 55/173 kB | 55/529 kB
+Progress (3): 0.1/1.9 MB | 59/173 kB | 55/529 kB
+Progress (3): 0.1/1.9 MB | 59/173 kB | 59/529 kB
+Progress (3): 0.1/1.9 MB | 59/173 kB | 59/529 kB
+Progress (3): 0.1/1.9 MB | 59/173 kB | 59/529 kB
+Progress (3): 0.1/1.9 MB | 59/173 kB | 59/529 kB
+Progress (3): 0.1/1.9 MB | 59/173 kB | 59/529 kB
+Progress (3): 0.1/1.9 MB | 59/173 kB | 63/529 kB
+Progress (3): 0.1/1.9 MB | 59/173 kB | 63/529 kB
+Progress (3): 0.1/1.9 MB | 63/173 kB | 63/529 kB
+Progress (3): 0.1/1.9 MB | 63/173 kB | 67/529 kB
+Progress (3): 0.1/1.9 MB | 63/173 kB | 67/529 kB
+Progress (3): 0.1/1.9 MB | 67/173 kB | 67/529 kB
+Progress (3): 0.1/1.9 MB | 67/173 kB | 67/529 kB
+Progress (3): 0.1/1.9 MB | 67/173 kB | 72/529 kB
+Progress (3): 0.1/1.9 MB | 72/173 kB | 72/529 kB
+Progress (3): 0.1/1.9 MB | 76/173 kB | 72/529 kB
+Progress (3): 0.1/1.9 MB | 76/173 kB | 72/529 kB
+Progress (3): 0.1/1.9 MB | 76/173 kB | 72/529 kB
+Progress (3): 0.1/1.9 MB | 76/173 kB | 72/529 kB
+Progress (3): 0.1/1.9 MB | 76/173 kB | 72/529 kB
+Progress (3): 0.1/1.9 MB | 76/173 kB | 72/529 kB
+Progress (3): 0.1/1.9 MB | 80/173 kB | 72/529 kB
+Progress (3): 0.1/1.9 MB | 80/173 kB | 72/529 kB
+Progress (3): 0.1/1.9 MB | 80/173 kB | 76/529 kB
+Progress (3): 0.1/1.9 MB | 80/173 kB | 76/529 kB
+Progress (3): 0.1/1.9 MB | 80/173 kB | 80/529 kB
+Progress (3): 0.1/1.9 MB | 80/173 kB | 84/529 kB
+Progress (3): 0.1/1.9 MB | 80/173 kB | 84/529 kB
+Progress (3): 0.1/1.9 MB | 80/173 kB | 89/529 kB
+Progress (3): 0.1/1.9 MB | 80/173 kB | 89/529 kB
+Progress (3): 0.1/1.9 MB | 80/173 kB | 93/529 kB
+Progress (3): 0.1/1.9 MB | 80/173 kB | 97/529 kB
+Progress (3): 0.1/1.9 MB | 80/173 kB | 101/529 kB
+Progress (3): 0.1/1.9 MB | 80/173 kB | 101/529 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0.9/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 2.3/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 3.7/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 5.0/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 6.4/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 7.8/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 9.1/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 11/27 kB 
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 12/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 12/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 14/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 15/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 16/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 18/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 19/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 21/27 kB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 22/27 kB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 22/27 kB | 0/2.7 MB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 22/27 kB | 0/2.7 MB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 22/27 kB | 0/2.7 MB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 22/27 kB | 0/2.7 MB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 22/27 kB | 0/2.7 MB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 22/27 kB | 0/2.7 MB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 22/27 kB | 0/2.7 MB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 23/27 kB | 0/2.7 MB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 23/27 kB | 0/2.7 MB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 23/27 kB | 0/2.7 MB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 25/27 kB | 0/2.7 MB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 26/27 kB | 0/2.7 MB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 27 kB | 0/2.7 MB   
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 27 kB | 0/2.7 MB
+Progress (5): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 27 kB | 0/2.7 MB
+                                                                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-data-mongodb/4.0.3/spring-boot-data-mongodb-4.0.3.jar (27 kB at 63 kB/s)
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 101/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 105/529 kB | 0/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 105/529 kB | 0.1/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 110/529 kB | 0.1/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 110/529 kB | 0.1/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 110/529 kB | 0.1/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 110/529 kB | 0.1/2.7 MB
+Progress (4): 0.1/1.9 MB | 80/173 kB | 114/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 80/173 kB | 114/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 80/173 kB | 118/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 80/173 kB | 118/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 80/173 kB | 122/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 80/173 kB | 127/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 80/173 kB | 131/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 80/173 kB | 135/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 80/173 kB | 135/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 80/173 kB | 139/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 80/173 kB | 143/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 80/173 kB | 148/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 80/173 kB | 148/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 80/173 kB | 148/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 82/173 kB | 148/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 82/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 86/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 90/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 95/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 95/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 99/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 103/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 107/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 112/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 116/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 120/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 124/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 128/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 131/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 135/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 140/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 144/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 148/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 152/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 156/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 161/173 kB | 152/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 161/173 kB | 156/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 165/173 kB | 156/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 165/173 kB | 160/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 169/173 kB | 160/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 173 kB | 160/529 kB | 0.1/2.7 MB    
+Progress (4): 0.2/1.9 MB | 173 kB | 160/529 kB | 0.1/2.7 MB
+Progress (4): 0.2/1.9 MB | 173 kB | 165/529 kB | 0.1/2.7 MB
+                                                           
+Downloaded from central: https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/5.6.3/mongodb-driver-sync-5.6.3.jar (173 kB at 338 kB/s)
+Progress (3): 0.2/1.9 MB | 169/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 169/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 173/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 173/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 177/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 177/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 177/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 177/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 177/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 177/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 177/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 177/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 177/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 177/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 177/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 181/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 181/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 186/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 186/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 190/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 194/529 kB | 0.1/2.7 MB
+Progress (3): 0.2/1.9 MB | 194/529 kB | 0.1/2.7 MB
+Progress (3): 0.3/1.9 MB | 194/529 kB | 0.1/2.7 MB
+Progress (3): 0.3/1.9 MB | 198/529 kB | 0.1/2.7 MB
+Progress (3): 0.3/1.9 MB | 203/529 kB | 0.1/2.7 MB
+Progress (3): 0.3/1.9 MB | 203/529 kB | 0.1/2.7 MB
+Progress (3): 0.3/1.9 MB | 207/529 kB | 0.1/2.7 MB
+Progress (3): 0.3/1.9 MB | 211/529 kB | 0.1/2.7 MB
+Progress (3): 0.3/1.9 MB | 211/529 kB | 0.1/2.7 MB
+Progress (3): 0.3/1.9 MB | 215/529 kB | 0.1/2.7 MB
+Progress (3): 0.3/1.9 MB | 215/529 kB | 0.1/2.7 MB
+Progress (3): 0.3/1.9 MB | 219/529 kB | 0.1/2.7 MB
+Progress (3): 0.3/1.9 MB | 224/529 kB | 0.1/2.7 MB
+Progress (3): 0.3/1.9 MB | 224/529 kB | 0.1/2.7 MB
+Progress (3): 0.3/1.9 MB | 224/529 kB | 0.1/2.7 MB
+Progress (3): 0.4/1.9 MB | 224/529 kB | 0.1/2.7 MB
+Progress (3): 0.4/1.9 MB | 224/529 kB | 0.1/2.7 MB
+Progress (3): 0.4/1.9 MB | 224/529 kB | 0.1/2.7 MB
+Progress (3): 0.4/1.9 MB | 224/529 kB | 0.1/2.7 MB
+Progress (3): 0.4/1.9 MB | 224/529 kB | 0.1/2.7 MB
+Progress (3): 0.4/1.9 MB | 240/529 kB | 0.1/2.7 MB
+Progress (3): 0.4/1.9 MB | 240/529 kB | 0.1/2.7 MB
+Progress (3): 0.4/1.9 MB | 240/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 240/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 240/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 240/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 240/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 240/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 240/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 256/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 256/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 256/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 256/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 256/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 256/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 256/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 256/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 273/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 274/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 274/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 274/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 274/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 291/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 291/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 291/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 291/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 291/529 kB | 0.2/2.7 MB
+Progress (3): 0.4/1.9 MB | 291/529 kB | 0.2/2.7 MB
+Progress (3): 0.5/1.9 MB | 291/529 kB | 0.2/2.7 MB
+Progress (3): 0.5/1.9 MB | 291/529 kB | 0.2/2.7 MB
+Progress (3): 0.5/1.9 MB | 291/529 kB | 0.2/2.7 MB
+Progress (3): 0.5/1.9 MB | 291/529 kB | 0.2/2.7 MB
+Progress (3): 0.5/1.9 MB | 307/529 kB | 0.2/2.7 MB
+Progress (3): 0.5/1.9 MB | 307/529 kB | 0.3/2.7 MB
+Progress (3): 0.5/1.9 MB | 324/529 kB | 0.3/2.7 MB
+Progress (3): 0.5/1.9 MB | 324/529 kB | 0.3/2.7 MB
+Progress (3): 0.5/1.9 MB | 324/529 kB | 0.3/2.7 MB
+Progress (3): 0.5/1.9 MB | 324/529 kB | 0.3/2.7 MB
+Progress (3): 0.5/1.9 MB | 340/529 kB | 0.3/2.7 MB
+Progress (3): 0.5/1.9 MB | 340/529 kB | 0.3/2.7 MB
+Progress (3): 0.5/1.9 MB | 340/529 kB | 0.3/2.7 MB
+Progress (3): 0.5/1.9 MB | 340/529 kB | 0.3/2.7 MB
+Progress (3): 0.5/1.9 MB | 340/529 kB | 0.3/2.7 MB
+Progress (3): 0.6/1.9 MB | 340/529 kB | 0.3/2.7 MB
+Progress (3): 0.6/1.9 MB | 340/529 kB | 0.3/2.7 MB
+Progress (3): 0.6/1.9 MB | 340/529 kB | 0.3/2.7 MB
+Progress (3): 0.6/1.9 MB | 340/529 kB | 0.3/2.7 MB
+Progress (3): 0.6/1.9 MB | 340/529 kB | 0.3/2.7 MB
+Progress (3): 0.6/1.9 MB | 340/529 kB | 0.3/2.7 MB
+Progress (3): 0.6/1.9 MB | 340/529 kB | 0.3/2.7 MB
+Progress (3): 0.7/1.9 MB | 340/529 kB | 0.3/2.7 MB
+Progress (3): 0.7/1.9 MB | 356/529 kB | 0.3/2.7 MB
+Progress (3): 0.7/1.9 MB | 356/529 kB | 0.3/2.7 MB
+Progress (3): 0.7/1.9 MB | 356/529 kB | 0.3/2.7 MB
+Progress (3): 0.7/1.9 MB | 356/529 kB | 0.4/2.7 MB
+Progress (3): 0.7/1.9 MB | 356/529 kB | 0.4/2.7 MB
+Progress (3): 0.7/1.9 MB | 356/529 kB | 0.4/2.7 MB
+Progress (3): 0.7/1.9 MB | 373/529 kB | 0.4/2.7 MB
+Progress (3): 0.7/1.9 MB | 373/529 kB | 0.4/2.7 MB
+Progress (3): 0.7/1.9 MB | 373/529 kB | 0.4/2.7 MB
+Progress (3): 0.7/1.9 MB | 373/529 kB | 0.4/2.7 MB
+Progress (3): 0.7/1.9 MB | 389/529 kB | 0.4/2.7 MB
+Progress (3): 0.7/1.9 MB | 389/529 kB | 0.4/2.7 MB
+Progress (3): 0.7/1.9 MB | 389/529 kB | 0.4/2.7 MB
+Progress (3): 0.7/1.9 MB | 389/529 kB | 0.4/2.7 MB
+Progress (3): 0.7/1.9 MB | 389/529 kB | 0.4/2.7 MB
+Progress (3): 0.8/1.9 MB | 389/529 kB | 0.4/2.7 MB
+Progress (3): 0.8/1.9 MB | 406/529 kB | 0.4/2.7 MB
+Progress (3): 0.8/1.9 MB | 406/529 kB | 0.5/2.7 MB
+Progress (3): 0.8/1.9 MB | 406/529 kB | 0.5/2.7 MB
+Progress (3): 0.8/1.9 MB | 406/529 kB | 0.5/2.7 MB
+Progress (3): 0.8/1.9 MB | 406/529 kB | 0.5/2.7 MB
+Progress (3): 0.8/1.9 MB | 406/529 kB | 0.5/2.7 MB
+Progress (3): 0.8/1.9 MB | 422/529 kB | 0.5/2.7 MB
+Progress (3): 0.8/1.9 MB | 422/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 422/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 422/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 438/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 455/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 455/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 471/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 479/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 495/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 495/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 495/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 495/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 495/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 495/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 495/529 kB | 0.5/2.7 MB
+Progress (3): 0.9/1.9 MB | 495/529 kB | 0.6/2.7 MB
+Progress (3): 0.9/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 0.9/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 0.9/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 0.9/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 1.0/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 1.0/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 1.0/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 1.0/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 1.0/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 1.0/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 1.0/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 1.0/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 1.0/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 1.0/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 1.0/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.6/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.7/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.7/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.7/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.7/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.7/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.7/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.7/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.7/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.1/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.2/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.2/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.2/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.2/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.2/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.2/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.2/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.2/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.2/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.3/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.3/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.3/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.3/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.3/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.3/1.9 MB | 512/529 kB | 0.8/2.7 MB
+Progress (3): 1.3/1.9 MB | 512/529 kB | 0.9/2.7 MB
+Progress (3): 1.3/1.9 MB | 512/529 kB | 0.9/2.7 MB
+Progress (3): 1.3/1.9 MB | 512/529 kB | 0.9/2.7 MB
+Progress (3): 1.3/1.9 MB | 512/529 kB | 0.9/2.7 MB
+Progress (3): 1.3/1.9 MB | 528/529 kB | 0.9/2.7 MB
+Progress (3): 1.3/1.9 MB | 529 kB | 0.9/2.7 MB    
+Progress (3): 1.3/1.9 MB | 529 kB | 0.9/2.7 MB
+                                              
+Downloaded from central: https://repo.maven.apache.org/maven2/org/mongodb/bson/5.6.3/bson-5.6.3.jar (529 kB at 244 kB/s)
+Progress (2): 1.3/1.9 MB | 0.9/2.7 MB
+Progress (2): 1.3/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.3/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.3/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.4/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.4/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.4/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.4/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.4/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.4/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.5/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.5/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.5/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.5/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.5/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.5/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.6/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.6/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.6/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.6/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.6/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.6/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.6/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.6/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.6/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.7/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.7/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.7/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.7/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.7/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.7/1.9 MB | 1.0/2.7 MB
+Progress (2): 1.7/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.7/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.7/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.7/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.8/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.8/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.8/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.8/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.8/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.8/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.8/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.8/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.8/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.8/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.9/1.9 MB | 1.1/2.7 MB
+Progress (2): 1.9/1.9 MB | 1.2/2.7 MB
+Progress (2): 1.9/1.9 MB | 1.2/2.7 MB
+Progress (2): 1.9 MB | 1.2/2.7 MB    
+Progress (2): 1.9 MB | 1.2/2.7 MB
+                                 
+Downloaded from central: https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/5.6.3/mongodb-driver-core-5.6.3.jar (1.9 MB at 768 kB/s)
+Progress (1): 1.2/2.7 MB
+Progress (1): 1.2/2.7 MB
+Progress (1): 1.2/2.7 MB
+Progress (1): 1.2/2.7 MB
+Progress (1): 1.3/2.7 MB
+Progress (1): 1.3/2.7 MB
+Progress (1): 1.3/2.7 MB
+Progress (1): 1.3/2.7 MB
+Progress (1): 1.3/2.7 MB
+Progress (1): 1.3/2.7 MB
+Progress (1): 1.4/2.7 MB
+Progress (1): 1.4/2.7 MB
+Progress (1): 1.4/2.7 MB
+Progress (1): 1.4/2.7 MB
+Progress (1): 1.4/2.7 MB
+Progress (1): 1.4/2.7 MB
+Progress (1): 1.4/2.7 MB
+Progress (1): 1.5/2.7 MB
+Progress (1): 1.5/2.7 MB
+Progress (1): 1.5/2.7 MB
+Progress (1): 1.5/2.7 MB
+Progress (1): 1.5/2.7 MB
+Progress (1): 1.5/2.7 MB
+Progress (1): 1.6/2.7 MB
+Progress (1): 1.6/2.7 MB
+Progress (1): 1.6/2.7 MB
+Progress (1): 1.6/2.7 MB
+Progress (1): 1.6/2.7 MB
+Progress (1): 1.6/2.7 MB
+Progress (1): 1.7/2.7 MB
+Progress (1): 1.7/2.7 MB
+Progress (1): 1.7/2.7 MB
+Progress (1): 1.7/2.7 MB
+Progress (1): 1.7/2.7 MB
+Progress (1): 1.7/2.7 MB
+Progress (1): 1.8/2.7 MB
+Progress (1): 1.8/2.7 MB
+Progress (1): 1.8/2.7 MB
+Progress (1): 1.8/2.7 MB
+Progress (1): 1.8/2.7 MB
+Progress (1): 1.8/2.7 MB
+Progress (1): 1.9/2.7 MB
+Progress (1): 1.9/2.7 MB
+Progress (1): 1.9/2.7 MB
+Progress (1): 1.9/2.7 MB
+Progress (1): 1.9/2.7 MB
+Progress (1): 1.9/2.7 MB
+Progress (1): 2.0/2.7 MB
+Progress (1): 2.0/2.7 MB
+Progress (1): 2.0/2.7 MB
+Progress (1): 2.0/2.7 MB
+Progress (1): 2.0/2.7 MB
+Progress (1): 2.0/2.7 MB
+Progress (1): 2.1/2.7 MB
+Progress (1): 2.1/2.7 MB
+Progress (1): 2.1/2.7 MB
+Progress (1): 2.1/2.7 MB
+Progress (1): 2.1/2.7 MB
+Progress (1): 2.1/2.7 MB
+Progress (1): 2.2/2.7 MB
+Progress (1): 2.2/2.7 MB
+Progress (1): 2.2/2.7 MB
+Progress (1): 2.2/2.7 MB
+Progress (1): 2.2/2.7 MB
+Progress (1): 2.2/2.7 MB
+Progress (1): 2.3/2.7 MB
+Progress (1): 2.3/2.7 MB
+Progress (1): 2.3/2.7 MB
+Progress (1): 2.3/2.7 MB
+Progress (1): 2.3/2.7 MB
+Progress (1): 2.3/2.7 MB
+Progress (1): 2.4/2.7 MB
+Progress (1): 2.4/2.7 MB
+Progress (1): 2.4/2.7 MB
+Progress (1): 2.4/2.7 MB
+Progress (1): 2.4/2.7 MB
+Progress (1): 2.4/2.7 MB
+Progress (1): 2.4/2.7 MB
+Progress (1): 2.5/2.7 MB
+Progress (1): 2.5/2.7 MB
+Progress (1): 2.5/2.7 MB
+Progress (1): 2.5/2.7 MB
+Progress (1): 2.5/2.7 MB
+Progress (1): 2.5/2.7 MB
+Progress (1): 2.6/2.7 MB
+Progress (1): 2.6/2.7 MB
+Progress (1): 2.6/2.7 MB
+Progress (1): 2.6/2.7 MB
+Progress (1): 2.6/2.7 MB
+Progress (1): 2.6/2.7 MB
+Progress (1): 2.7 MB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-mongodb/5.0.3/spring-data-mongodb-5.0.3.jar (2.7 MB at 707 kB/s)
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ backend ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 17 source files with javac [debug parameters release 17] to target\classes
+[INFO] /C:/Users/lenovo/OneDrive/Desktop/VoicePay/backend/src/main/java/com/voicepay/backend/security/JwtUtils.java: C:\Users\lenovo\OneDrive\Desktop\VoicePay\backend\src\main\java\com\voicepay\backend\security\JwtUtils.java uses or overrides a deprecated API.
+[INFO] /C:/Users/lenovo/OneDrive/Desktop/VoicePay/backend/src/main/java/com/voicepay/backend/security/JwtUtils.java: Recompile with -Xlint:deprecation for details.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  7.477 s
+[INFO] Finished at: 2026-02-25T20:19:07+05:30
+[INFO] ------------------------------------------------------------------------
